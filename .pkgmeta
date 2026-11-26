@@ -1,14 +1,3 @@
-package-as: LibSharedMediaControls
-
 ignore:
-  - .github
-  - .gitignore
-  - .vscode
-  - .idea
-  - .release
   - AGENT.MD
   - images
-  - "*.code-workspace"
-  - "*.tmp"
-  - "*.bak"
-  - "*.zip"
