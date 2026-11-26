@@ -12,5 +12,5 @@
 libs\LibStub\LibStub.lua
 libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
 libs\LibSharedMedia-3.0\LibSharedMedia-3.0.lua
-LibSharedMediaControls-1.0.lua
+LibSharedMediaControls-1.0\LibSharedMediaControls-1.0.lua
 Demo.lua

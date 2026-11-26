@@ -10,17 +10,17 @@ the separate notices covering bundled dependencies.
 
 | Status Bars | Fonts |
 | --- | --- |
-| ![Tinted status-bar texture previews](images/StatusBar.jpg) | ![Font names rendered with color and outline](images/Font3.jpg) |
+| ![Tinted status-bar texture previews](../images/StatusBar.jpg) | ![Font names rendered with color and outline](../images/Font3.jpg) |
 | **Backgrounds** | **Borders** |
-| ![Tinted menu-wide background hover preview](images/Background2.jpg) | ![Tinted border artwork around the menu](images/Borders2.jpg) |
+| ![Tinted menu-wide background hover preview](../images/Background2.jpg) | ![Tinted border artwork around the menu](../images/Borders2.jpg) |
 | **Sounds** | |
-| ![Independent sound preview buttons](images/Sound1.jpg) | |
+| ![Independent sound preview buttons](../images/Sound1.jpg) | |
 
 ## Loading
 
 The standalone library package includes a Demo.
 
-For embedding, load only `LibSharedMediaControls-1.0.lua` after LibStub and
+For embedding, load only `LibSharedMediaControls-1.0/LibSharedMediaControls-1.0.lua` after LibStub and
 LibSharedMedia-3.0 (which requires CallbackHandler-1.0), before your Settings setup.
 `Blizzard_Settings_Shared` must be available when calling constructors.
 
@@ -195,7 +195,7 @@ Existing in-menu previews continue to run.
 
 ## Expanded examples
 
-See [Demo.lua](Demo.lua) for all five constructors with companion controls and
+See [Demo.lua](../Demo.lua) for all five constructors with companion controls and
 selection callbacks. The demo is an ordinary consumer
 of the public API; embedding the library does not load it.
 
@@ -207,7 +207,7 @@ to refresh all options. Sound previews read the channel when clicked.
 
 ## Standalone demo
 
-Run `/lsmc` to open the demo. [Demo.lua](Demo.lua) is example code demonstrating
+Run `/lsmc` to open the demo. [Demo.lua](../Demo.lua) is example code demonstrating
 all five selectors and their full set of companion options: texture tinting,
 font size/color/outline, border color/edge size, and sound playback channels.
 It includes hover previews, speaker buttons, selection callbacks, and persistence.
@@ -219,7 +219,7 @@ the [MIT License](LICENSE), copyright (c) 2026 Orionshock. Retain the copyright
 and permission notice when embedding the library; it is included in the Lua header.
 
 Bundled dependencies retain their original authorship and license notices in
-`libs/`. LibSharedMedia-3.0 is LGPL 2.1; CallbackHandler-1.0 carries the Ace3 BSD
+[`libs/`](../libs/). LibSharedMedia-3.0 is LGPL 2.1; CallbackHandler-1.0 carries the Ace3 BSD
 notice; LibStub's source declares it public domain and its existing accompanying
 notice is retained. The MIT grant does not relicense those dependencies or
 Blizzard's APIs and code. See each dependency's source header and license file.
